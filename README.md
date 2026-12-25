@@ -84,9 +84,8 @@ pip install "git+https://github.com/saagpatel/agent-permission-diff-bot.git@e241
 ## Development setup
 
 Building and testing from a clone needs Make, `python3`, and [uv](https://docs.astral.sh/uv/)
-0.13.9 or any later 0.13.x. The repo pins uv with
-`required-version = ">=0.13.9,<0.14"` in `pyproject.toml`, so a 0.14 release is rejected until the
-pin is raised. CI runs exactly 0.13.9.
+0.13.9 or newer. The repo sets the oldest accepted uv with
+`required-version = ">=0.13.9"` in `pyproject.toml`. CI runs exactly 0.13.9.
 
 uv uses Python 3.14.8 from `.python-version` and downloads it if needed. From the repository root:
 
@@ -493,7 +492,7 @@ JSON output is disabled.
 ### Stack
 
 - Python 3.11 and newer; Python 3.14.8 is the pinned local development interpreter.
-- `pyproject.toml` constrains uv to 0.13.9 or a later 0.13.x and pins Ruff, mypy, and pytest
+- `pyproject.toml` constrains uv to 0.13.9 or newer and pins Ruff, mypy, and pytest
   in the development dependency group recorded in `uv.lock`.
 
 ### Known risks
