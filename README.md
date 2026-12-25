@@ -87,7 +87,7 @@ Building and testing from a clone needs Make, `python3`, and [uv](https://docs.a
 0.13.9 or newer. The repo sets the oldest accepted uv with
 `required-version = ">=0.13.9"` in `pyproject.toml`. CI runs exactly 0.13.9.
 
-uv uses Python 3.14.8 from `.python-version` and downloads it if needed. From the repository root:
+uv uses Python 3.14 from `.python-version` and downloads it if needed. From the repository root:
 
 ```bash
 make setup   # uv sync --locked: create the environment from uv.lock
@@ -491,7 +491,7 @@ JSON output is disabled.
 
 ### Stack
 
-- Python 3.11 and newer; Python 3.14.8 is the pinned local development interpreter.
+- Python 3.11 and newer; Python 3.14 is the local development interpreter.
 - `pyproject.toml` constrains uv to 0.13.9 or newer and pins Ruff, mypy, and pytest
   in the development dependency group recorded in `uv.lock`.
 
