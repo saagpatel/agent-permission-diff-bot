@@ -85,7 +85,7 @@ pip install "git+https://github.com/saagpatel/agent-permission-diff-bot.git@e241
 
 Building and testing from a clone needs Make, `python3`, and [uv](https://docs.astral.sh/uv/)
 0.13.9 or newer. The repo sets the oldest accepted uv with
-`required-version = ">=0.13.9"` in `pyproject.toml`. CI runs exactly 0.13.9.
+`required-version = ">=0.13.0"` in `pyproject.toml`. CI runs exactly 0.13.9.
 
 uv uses Python 3.14 from `.python-version` and downloads it if needed. From the repository root:
 
