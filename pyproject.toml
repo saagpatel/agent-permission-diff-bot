@@ -33,10 +33,10 @@ app = [
 [dependency-groups]
 dev = [
     "agent-permission-diff-bot[app]",
-    "markdown-it-py==4.2.0",
+    "markdown-it-py==4.4.0",
     "mypy==1.20.0",
-    "pytest==9.1.1",
-    "ruff==0.15.18",
+    "pytest==9.2.0",
+    "ruff==0.17.8",
     "types-PyYAML==6.0.12.20250915",
 ]
 
