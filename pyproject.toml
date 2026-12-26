@@ -34,7 +34,7 @@ app = [
 dev = [
     "agent-permission-diff-bot[app]",
     "markdown-it-py==4.2.0",
-    "mypy==1.20.0",
+    "mypy==2.5.0",
     "pytest==9.1.1",
     "ruff==0.15.18",
     "types-PyYAML==6.0.12.20250915",
