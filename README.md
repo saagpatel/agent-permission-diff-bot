@@ -400,7 +400,7 @@ the full walk-through is in [docs/github-app.md](docs/github-app.md#register-and
 5. Close and reopen a pull request (or push) to see the two check runs and the comment.
 
 An App that is already registered and installed needs only steps 4 and 5. No new
-permissions or events are needed for the current checks. The docs map seven recorded demo
+permissions or events are needed for the current checks. The docs map nine recorded demo
 pull requests to the checks you can replay locally.
 
 The App is **experimental**. Known limits, tracked in

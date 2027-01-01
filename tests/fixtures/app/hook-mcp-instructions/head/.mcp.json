@@ -4,7 +4,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "orders-db-mcp"
+        "@modelcontextprotocol/server-memory"
       ],
       "env": {
         "ORDERS_DB_TOKEN": "${ORDERS_DB_TOKEN}"
