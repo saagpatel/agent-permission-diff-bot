@@ -661,3 +661,41 @@ def _git(repo: Path, *args: str) -> str:
         text=True,
     )
     return result.stdout
+
+
+OLD_REPORT_SCHEMA = "https://agent-permission-diff.dev/schemas/mcp-server-card-drift-report-v1.json"
+NEW_REPORT_SCHEMA = (
+    "https://saagarpatel.dev/schemas/agent-permission-diff-bot/mcp-server-card-drift-report-v1.json"
+)
+
+
+def test_report_saved_with_the_old_schema_address_still_validates(
+    capsys: pytest.CaptureFixture[str],
+) -> None:
+    saved = FIXTURES.parent / "server_card_report" / "saved-before-own-address.json"
+    assert json.loads(saved.read_text(encoding="utf-8"))["$schema"] == OLD_REPORT_SCHEMA
+
+    assert main(["server-card-diff", "--validate-json", str(saved), "--schema", "report"]) == 0
+    assert json.loads(capsys.readouterr().out)["errors"] == []
+
+
+def test_only_the_new_schema_address_is_written() -> None:
+    report = report_for("current-base.server.json", "current-head.server.json").to_dict()
+
+    assert report["$schema"] == NEW_REPORT_SCHEMA
+    assert explain_server_card_schema()["report_schema"] == NEW_REPORT_SCHEMA
+    assert server_card_json_schema("report")["$id"] == NEW_REPORT_SCHEMA
+
+
+def test_contract_saved_with_the_old_schema_address_still_validates() -> None:
+    contract = explain_server_card_schema()
+    contract["report_schema"] = OLD_REPORT_SCHEMA
+
+    assert validate_server_card_json(contract, "contract")["valid"] is True
+
+
+def test_report_with_any_other_schema_address_is_rejected() -> None:
+    report = report_for("current-base.server.json", "current-head.server.json").to_dict()
+    report["$schema"] = "https://vendor.example.test/schemas/report.json"
+
+    assert validate_server_card_json(report, "report")["valid"] is False

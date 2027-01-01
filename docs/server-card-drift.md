@@ -133,6 +133,9 @@ agent-permission-diff server-card-diff \
 The checked-in report schema is
 [`schemas/mcp-server-card-drift-report-v1.schema.json`](../schemas/mcp-server-card-drift-report-v1.schema.json).
 
+New reports carry a `$schema` address under `https://saagarpatel.dev/schemas/`. Validation
+also accepts the address that earlier releases wrote, so saved reports still pass.
+
 ## Five-minute local demo
 
 From the repository root:

@@ -1,10 +1,13 @@
 {
-  "$id": "https://agent-permission-diff.dev/schemas/mcp-server-card-drift-report-v1.json",
+  "$id": "https://saagarpatel.dev/schemas/agent-permission-diff-bot/mcp-server-card-drift-report-v1.json",
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "additionalProperties": false,
   "properties": {
     "$schema": {
-      "const": "https://agent-permission-diff.dev/schemas/mcp-server-card-drift-report-v1.json"
+      "enum": [
+        "https://saagarpatel.dev/schemas/agent-permission-diff-bot/mcp-server-card-drift-report-v1.json",
+        "https://agent-permission-diff.dev/schemas/mcp-server-card-drift-report-v1.json"
+      ]
     },
     "changes": {
       "items": {
