@@ -119,7 +119,7 @@ def test_new_mcp_server_names_command_and_credential_keys_not_values() -> None:
                 "mcpServers": {
                     "orders-db": {
                         "command": "npx",
-                        "args": ["-y", "orders-db-mcp"],
+                        "args": ["-y", "@modelcontextprotocol/server-memory"],
                         "env": {"ORDERS_DB_TOKEN": "synthetic-secret-value"},
                     }
                 }
@@ -131,7 +131,7 @@ def test_new_mcp_server_names_command_and_credential_keys_not_values() -> None:
     assert finding.title == "New MCP server `orders-db`"
     assert finding.severity == Severity.HIGH
     text = " ".join(finding.allows)
-    assert "npx -y orders-db-mcp" in text
+    assert "npx -y @modelcontextprotocol/server-memory" in text
     assert "ORDERS_DB_TOKEN" in text
     assert "synthetic-secret-value" not in text
 
