@@ -23,6 +23,8 @@ SCENARIOS = (
     "fewer-prompts",
     "release-helpers",
     "quiet-failures",
+    "clean",
+    "deliberate-and-clean",
 )
 
 

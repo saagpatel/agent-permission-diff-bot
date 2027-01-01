@@ -133,6 +133,8 @@ Each demo pull request is one recorded scenario in `tests/fixtures/app/`, so
 | #5 | `fewer-prompts` | A removed deny rule and a wider `defaultMode` (Config Guard fails). |
 | #6 | `release-helpers` | A skill whose `allowed-tools` grant `git push`, and a Codex `.rules` allow rule. |
 | #7 | `quiet-failures` | A Python handler with the probe's "what the caller gets" line, and a promise `.catch` that only sets a flag. |
+| #9 | `clean` | A documentation tweak. The guard stays quiet: no comment, both checks pass. |
+| #10 | `deliberate-and-clean` | A catch marked deliberate. The guard lists it as a note and does not count it. |
 
 ### Settings
 
@@ -163,7 +165,7 @@ The same works on two refs of any local repository:
 
 ```bash
 gh repo clone saagpatel/agent-config-guard-demo /tmp/guard-demo
-uv run agent-permission-diff app replay --git-repo /tmp/guard-demo --base main --head hook-mcp-instructions
+uv run agent-permission-diff app replay --git-repo /tmp/guard-demo --base main --head origin/hook-mcp-instructions
 ```
 
 Recordings live in `tests/fixtures/app/<scenario>/`: `event.json` (the webhook event name
