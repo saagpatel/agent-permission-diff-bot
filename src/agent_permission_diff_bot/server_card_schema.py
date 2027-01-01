@@ -6,6 +6,7 @@ from typing import Any
 from agent_permission_diff_bot.server_card_diff import RULES
 from agent_permission_diff_bot.server_card_model import (
     CONTRACT_SCHEMA_VERSION,
+    KNOWN_REPORT_SCHEMAS,
     REPORT_SCHEMA,
     REPORT_SCHEMA_VERSION,
     standards_contract,
@@ -285,7 +286,7 @@ def _report_schema() -> dict[str, Any]:
             "gate",
         ],
         "properties": {
-            "$schema": {"const": REPORT_SCHEMA},
+            "$schema": {"enum": list(KNOWN_REPORT_SCHEMAS)},
             "schema_version": {"const": REPORT_SCHEMA_VERSION},
             "contract_version": {"const": CONTRACT_SCHEMA_VERSION},
             "report_id": {"type": "string", "pattern": "^mcp-drift-[0-9a-f]{20}$"},
@@ -331,7 +332,10 @@ def _provenance_schema() -> dict[str, Any]:
 def _contract_schema() -> dict[str, Any]:
     return {
         "$schema": "https://json-schema.org/draft/2020-12/schema",
-        "$id": "https://agent-permission-diff.dev/schemas/mcp-server-card-contract-v1.json",
+        "$id": (
+            "https://saagarpatel.dev/schemas/agent-permission-diff-bot/"
+            "mcp-server-card-contract-v1.json"
+        ),
         "title": "MCP Server Card Drift Examiner contract v1",
         "type": "object",
         "additionalProperties": False,
@@ -356,7 +360,7 @@ def _contract_schema() -> dict[str, Any]:
             "contract": {"const": "MCP Server Card Drift Examiner"},
             "contract_version": {"const": CONTRACT_SCHEMA_VERSION},
             "report_schema_version": {"const": REPORT_SCHEMA_VERSION},
-            "report_schema": {"const": REPORT_SCHEMA},
+            "report_schema": {"enum": list(KNOWN_REPORT_SCHEMAS)},
             "input_kinds": {"const": list(INPUT_KINDS)},
             "drift_kinds": {"const": list(DRIFT_KINDS)},
             "field_states": {"const": list(FIELD_STATES)},

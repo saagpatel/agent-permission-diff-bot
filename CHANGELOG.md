@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Moved the server-card report and contract schema addresses to `saagarpatel.dev`. New
+  reports carry the new `$schema` value; reports saved with the old one still validate.
 - Added a GitHub App (`agent-permission-diff app serve`) with two check runs and one
   updated PR comment: Agent Config Guard (permission widening explained with the vendored
   Range allow-rule engine) and Swallowed errors (new caught-and-dropped errors in Python and

@@ -15,7 +15,15 @@ ContractFamily = Literal[
     "malformed",
 ]
 
-REPORT_SCHEMA = "https://agent-permission-diff.dev/schemas/mcp-server-card-drift-report-v1.json"
+REPORT_SCHEMA = (
+    "https://saagarpatel.dev/schemas/agent-permission-diff-bot/mcp-server-card-drift-report-v1.json"
+)
+# Reports saved by earlier releases carry the old address and must still validate.
+# Nothing writes it any more.
+KNOWN_REPORT_SCHEMAS = (
+    REPORT_SCHEMA,
+    "https://agent-permission-diff.dev/schemas/mcp-server-card-drift-report-v1.json",
+)
 REPORT_SCHEMA_VERSION = "1.0.0"
 CONTRACT_SCHEMA_VERSION = "1.0.0"
 STANDARDS_AS_OF = "2026-08-11"

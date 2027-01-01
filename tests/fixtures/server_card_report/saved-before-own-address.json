@@ -1,0 +1,1083 @@
+{
+  "$schema": "https://agent-permission-diff.dev/schemas/mcp-server-card-drift-report-v1.json",
+  "changes": [
+    {
+      "base": {
+        "display": "[https://weather.example.test/mcp]",
+        "state": "present"
+      },
+      "card_key": "io.example/weather",
+      "category": "endpoint",
+      "confidence": "high",
+      "explanation": "Declared endpoint field `endpoints.declared` changed value. This is declaration drift; observed runtime behavior remains UNKNOWN.",
+      "head": {
+        "display": "[https://pkg.example.test/mcp, https://weather.example.test/sse, https://weather.example.test/v2/mcp]",
+        "state": "present"
+      },
+      "kind": "changed",
+      "locations": [
+        "current-base.server.json",
+        "current-head.server.json"
+      ],
+      "path": "endpoints.declared",
+      "rule_id": "MCP008",
+      "severity": "high",
+      "source_contracts": [
+        "mcp_registry_server_json"
+      ],
+      "standard": true
+    },
+    {
+      "base": {
+        "display": "ABSENT",
+        "state": "absent"
+      },
+      "card_key": "io.example/weather",
+      "category": "authentication",
+      "confidence": "medium",
+      "explanation": "Declared authentication field `extensions.authentication.scopes` was newly declared. This is declaration drift; observed runtime behavior remains UNKNOWN.",
+      "head": {
+        "display": "<array sha256:5c1c27a487ae>",
+        "state": "present"
+      },
+      "kind": "added",
+      "locations": [
+        "current-base.server.json",
+        "current-head.server.json"
+      ],
+      "path": "extensions.authentication.scopes",
+      "rule_id": "MCP005",
+      "severity": "medium",
+      "source_contracts": [
+        "vendor_extension"
+      ],
+      "standard": false
+    },
+    {
+      "base": {
+        "display": "ABSENT",
+        "state": "absent"
+      },
+      "card_key": "io.example/weather",
+      "category": "authentication",
+      "confidence": "medium",
+      "explanation": "Declared authentication field `extensions.authentication.type` was newly declared. This is declaration drift; observed runtime behavior remains UNKNOWN.",
+      "head": {
+        "display": "<str sha256:0556f54703df>",
+        "state": "present"
+      },
+      "kind": "added",
+      "locations": [
+        "current-base.server.json",
+        "current-head.server.json"
+      ],
+      "path": "extensions.authentication.type",
+      "rule_id": "MCP005",
+      "severity": "medium",
+      "source_contracts": [
+        "vendor_extension"
+      ],
+      "standard": false
+    },
+    {
+      "base": {
+        "display": "ABSENT",
+        "state": "absent"
+      },
+      "card_key": "io.example/weather",
+      "category": "capability",
+      "confidence": "medium",
+      "explanation": "Declared capability field `extensions.capabilities.prompts` was newly declared. This is declaration drift; observed runtime behavior remains UNKNOWN.",
+      "head": {
+        "display": "<bool sha256:b5bea41b6c62>",
+        "state": "present"
+      },
+      "kind": "added",
+      "locations": [
+        "current-base.server.json",
+        "current-head.server.json"
+      ],
+      "path": "extensions.capabilities.prompts",
+      "rule_id": "MCP006",
+      "severity": "medium",
+      "source_contracts": [
+        "vendor_extension"
+      ],
+      "standard": false
+    },
+    {
+      "base": {
+        "display": "<bool sha256:fcbcf165908d>",
+        "state": "present"
+      },
+      "card_key": "io.example/weather",
+      "category": "capability",
+      "confidence": "medium",
+      "explanation": "Declared capability field `extensions.capabilities.resources.subscribe` changed value. This is declaration drift; observed runtime behavior remains UNKNOWN.",
+      "head": {
+        "display": "<bool sha256:b5bea41b6c62>",
+        "state": "present"
+      },
+      "kind": "changed",
+      "locations": [
+        "current-base.server.json",
+        "current-head.server.json"
+      ],
+      "path": "extensions.capabilities.resources.subscribe",
+      "rule_id": "MCP006",
+      "severity": "medium",
+      "source_contracts": [
+        "vendor_extension"
+      ],
+      "standard": false
+    },
+    {
+      "base": {
+        "display": "<str sha256:4cd87f9afe0f>",
+        "state": "present"
+      },
+      "card_key": "io.example/weather",
+      "category": "extension",
+      "confidence": "low",
+      "explanation": "Declared extension field `extensions.x-example.opaque` changed value. This is declaration drift; observed runtime behavior remains UNKNOWN.",
+      "head": {
+        "display": "<str sha256:f02ceb212f0a>",
+        "state": "present"
+      },
+      "kind": "changed",
+      "locations": [
+        "current-base.server.json",
+        "current-head.server.json"
+      ],
+      "path": "extensions.x-example.opaque",
+      "rule_id": "MCP012",
+      "severity": "low",
+      "source_contracts": [
+        "vendor_extension"
+      ],
+      "standard": false
+    },
+    {
+      "base": {
+        "display": "Weather",
+        "state": "present"
+      },
+      "card_key": "io.example/weather",
+      "category": "identity",
+      "confidence": "high",
+      "explanation": "Declared identity field `identity.title` changed value. This is declaration drift; observed runtime behavior remains UNKNOWN.",
+      "head": {
+        "display": "Weather Plus",
+        "state": "present"
+      },
+      "kind": "changed",
+      "locations": [
+        "current-base.server.json",
+        "current-head.server.json"
+      ],
+      "path": "identity.title",
+      "rule_id": "MCP001",
+      "severity": "low",
+      "source_contracts": [
+        "mcp_registry_server_json"
+      ],
+      "standard": true
+    },
+    {
+      "base": {
+        "display": "1.0.0",
+        "state": "present"
+      },
+      "card_key": "io.example/weather",
+      "category": "version",
+      "confidence": "high",
+      "explanation": "Declared version field `identity.version` changed value. This is declaration drift; observed runtime behavior remains UNKNOWN.",
+      "head": {
+        "display": "2.0.0",
+        "state": "present"
+      },
+      "kind": "changed",
+      "locations": [
+        "current-base.server.json",
+        "current-head.server.json"
+      ],
+      "path": "identity.version",
+      "rule_id": "MCP002",
+      "severity": "medium",
+      "source_contracts": [
+        "mcp_registry_server_json"
+      ],
+      "standard": true
+    },
+    {
+      "base": {
+        "display": "<array sha256:82cbf9fda023>",
+        "state": "present"
+      },
+      "card_key": "io.example/weather",
+      "category": "package_provenance",
+      "confidence": "high",
+      "explanation": "Declared package provenance field `packages.declared` changed value. This is declaration drift; observed runtime behavior remains UNKNOWN.",
+      "head": {
+        "display": "<array sha256:fb9dcdbd7ef6>",
+        "state": "present"
+      },
+      "kind": "changed",
+      "locations": [
+        "current-base.server.json",
+        "current-head.server.json"
+      ],
+      "path": "packages.declared",
+      "rule_id": "MCP003",
+      "severity": "high",
+      "source_contracts": [
+        "mcp_registry_server_json"
+      ],
+      "standard": true
+    },
+    {
+      "base": {
+        "display": "true",
+        "state": "present"
+      },
+      "card_key": "io.example/weather",
+      "category": "authentication",
+      "confidence": "high",
+      "explanation": "A declared authentication input became optional, weakening the declaration. This is declaration drift; observed runtime behavior remains UNKNOWN.",
+      "head": {
+        "display": "false",
+        "state": "present"
+      },
+      "kind": "changed",
+      "locations": [
+        "current-base.server.json",
+        "current-head.server.json"
+      ],
+      "path": "packages[npm-563c86ba08].environment[WEATHER_API_KEY].is_required",
+      "rule_id": "MCP005",
+      "severity": "high",
+      "source_contracts": [
+        "mcp_registry_server_json"
+      ],
+      "standard": true
+    },
+    {
+      "base": {
+        "display": "true",
+        "state": "present"
+      },
+      "card_key": "io.example/weather",
+      "category": "authentication",
+      "confidence": "high",
+      "explanation": "A declared secret-handling marker was removed, weakening metadata guidance. This is declaration drift; observed runtime behavior remains UNKNOWN.",
+      "head": {
+        "display": "false",
+        "state": "present"
+      },
+      "kind": "changed",
+      "locations": [
+        "current-base.server.json",
+        "current-head.server.json"
+      ],
+      "path": "packages[npm-563c86ba08].environment[WEATHER_API_KEY].is_secret",
+      "rule_id": "MCP005",
+      "severity": "critical",
+      "source_contracts": [
+        "mcp_registry_server_json"
+      ],
+      "standard": true
+    },
+    {
+      "base": {
+        "display": "[REDACTED]",
+        "state": "present"
+      },
+      "card_key": "io.example/weather",
+      "category": "authentication",
+      "confidence": "high",
+      "explanation": "Declared authentication field `packages[npm-563c86ba08].environment[WEATHER_API_KEY].value` changed value. This is declaration drift; observed runtime behavior remains UNKNOWN.",
+      "head": {
+        "display": "[REDACTED]",
+        "state": "present"
+      },
+      "kind": "changed",
+      "locations": [
+        "current-base.server.json",
+        "current-head.server.json"
+      ],
+      "path": "packages[npm-563c86ba08].environment[WEATHER_API_KEY].value",
+      "rule_id": "MCP005",
+      "severity": "medium",
+      "source_contracts": [
+        "mcp_registry_server_json"
+      ],
+      "standard": true
+    },
+    {
+      "base": {
+        "display": "ABSENT",
+        "state": "absent"
+      },
+      "card_key": "io.example/weather",
+      "category": "package_provenance",
+      "confidence": "high",
+      "explanation": "Declared package provenance field `packages[npm-563c86ba08].registry_base_url` was newly declared. This is declaration drift; observed runtime behavior remains UNKNOWN.",
+      "head": {
+        "display": "https://registry.example.test",
+        "state": "present"
+      },
+      "kind": "added",
+      "locations": [
+        "current-base.server.json",
+        "current-head.server.json"
+      ],
+      "path": "packages[npm-563c86ba08].registry_base_url",
+      "rule_id": "MCP003",
+      "severity": "medium",
+      "source_contracts": [
+        "mcp_registry_server_json"
+      ],
+      "standard": true
+    },
+    {
+      "base": {
+        "display": "stdio",
+        "state": "present"
+      },
+      "card_key": "io.example/weather",
+      "category": "transport",
+      "confidence": "high",
+      "explanation": "Declared transport field `packages[npm-563c86ba08].transport.type` changed value. This is declaration drift; observed runtime behavior remains UNKNOWN.",
+      "head": {
+        "display": "streamable-http",
+        "state": "present"
+      },
+      "kind": "changed",
+      "locations": [
+        "current-base.server.json",
+        "current-head.server.json"
+      ],
+      "path": "packages[npm-563c86ba08].transport.type",
+      "rule_id": "MCP004",
+      "severity": "high",
+      "source_contracts": [
+        "mcp_registry_server_json"
+      ],
+      "standard": true
+    },
+    {
+      "base": {
+        "display": "ABSENT",
+        "state": "absent"
+      },
+      "card_key": "io.example/weather",
+      "category": "endpoint",
+      "confidence": "high",
+      "explanation": "Declared endpoint field `packages[npm-563c86ba08].transport.url` was newly declared. This is declaration drift; observed runtime behavior remains UNKNOWN.",
+      "head": {
+        "display": "https://pkg.example.test/mcp",
+        "state": "present"
+      },
+      "kind": "added",
+      "locations": [
+        "current-base.server.json",
+        "current-head.server.json"
+      ],
+      "path": "packages[npm-563c86ba08].transport.url",
+      "rule_id": "MCP008",
+      "severity": "high",
+      "source_contracts": [
+        "mcp_registry_server_json"
+      ],
+      "standard": true
+    },
+    {
+      "base": {
+        "display": "1.0.0",
+        "state": "present"
+      },
+      "card_key": "io.example/weather",
+      "category": "package_provenance",
+      "confidence": "high",
+      "explanation": "Declared package provenance field `packages[npm-563c86ba08].version` changed value. This is declaration drift; observed runtime behavior remains UNKNOWN.",
+      "head": {
+        "display": "2.0.0",
+        "state": "present"
+      },
+      "kind": "changed",
+      "locations": [
+        "current-base.server.json",
+        "current-head.server.json"
+      ],
+      "path": "packages[npm-563c86ba08].version",
+      "rule_id": "MCP003",
+      "severity": "high",
+      "source_contracts": [
+        "mcp_registry_server_json"
+      ],
+      "standard": true
+    },
+    {
+      "base": {
+        "display": "[REDACTED]",
+        "state": "present"
+      },
+      "card_key": "io.example/weather",
+      "category": "package_provenance",
+      "confidence": "high",
+      "explanation": "Declared package provenance field `packages[oci-cad952abcb].file_sha256` is no longer declared. This is declaration drift; observed runtime behavior remains UNKNOWN.",
+      "head": {
+        "display": "ABSENT",
+        "state": "absent"
+      },
+      "kind": "removed",
+      "locations": [
+        "current-base.server.json",
+        "current-head.server.json"
+      ],
+      "path": "packages[oci-cad952abcb].file_sha256",
+      "rule_id": "MCP003",
+      "severity": "high",
+      "source_contracts": [
+        "mcp_registry_server_json"
+      ],
+      "standard": true
+    },
+    {
+      "base": {
+        "display": "ghcr.io/example/weather-mcp:1.0.0",
+        "state": "present"
+      },
+      "card_key": "io.example/weather",
+      "category": "package_provenance",
+      "confidence": "high",
+      "explanation": "Declared package provenance field `packages[oci-cad952abcb].identifier` is no longer declared. This is declaration drift; observed runtime behavior remains UNKNOWN.",
+      "head": {
+        "display": "ABSENT",
+        "state": "absent"
+      },
+      "kind": "removed",
+      "locations": [
+        "current-base.server.json",
+        "current-head.server.json"
+      ],
+      "path": "packages[oci-cad952abcb].identifier",
+      "rule_id": "MCP003",
+      "severity": "high",
+      "source_contracts": [
+        "mcp_registry_server_json"
+      ],
+      "standard": true
+    },
+    {
+      "base": {
+        "display": "oci",
+        "state": "present"
+      },
+      "card_key": "io.example/weather",
+      "category": "package_provenance",
+      "confidence": "high",
+      "explanation": "Declared package provenance field `packages[oci-cad952abcb].registry_type` is no longer declared. This is declaration drift; observed runtime behavior remains UNKNOWN.",
+      "head": {
+        "display": "ABSENT",
+        "state": "absent"
+      },
+      "kind": "removed",
+      "locations": [
+        "current-base.server.json",
+        "current-head.server.json"
+      ],
+      "path": "packages[oci-cad952abcb].registry_type",
+      "rule_id": "MCP003",
+      "severity": "high",
+      "source_contracts": [
+        "mcp_registry_server_json"
+      ],
+      "standard": true
+    },
+    {
+      "base": {
+        "display": "stdio",
+        "state": "present"
+      },
+      "card_key": "io.example/weather",
+      "category": "transport",
+      "confidence": "high",
+      "explanation": "Declared transport field `packages[oci-cad952abcb].transport.type` is no longer declared. This is declaration drift; observed runtime behavior remains UNKNOWN.",
+      "head": {
+        "display": "ABSENT",
+        "state": "absent"
+      },
+      "kind": "removed",
+      "locations": [
+        "current-base.server.json",
+        "current-head.server.json"
+      ],
+      "path": "packages[oci-cad952abcb].transport.type",
+      "rule_id": "MCP004",
+      "severity": "high",
+      "source_contracts": [
+        "mcp_registry_server_json"
+      ],
+      "standard": true
+    },
+    {
+      "base": {
+        "display": "ABSENT",
+        "state": "absent"
+      },
+      "card_key": "io.example/weather",
+      "category": "package_provenance",
+      "confidence": "high",
+      "explanation": "Declared package provenance field `packages[pypi-6945203a64].identifier` was newly declared. This is declaration drift; observed runtime behavior remains UNKNOWN.",
+      "head": {
+        "display": "example-weather-mcp",
+        "state": "present"
+      },
+      "kind": "added",
+      "locations": [
+        "current-base.server.json",
+        "current-head.server.json"
+      ],
+      "path": "packages[pypi-6945203a64].identifier",
+      "rule_id": "MCP003",
+      "severity": "medium",
+      "source_contracts": [
+        "mcp_registry_server_json"
+      ],
+      "standard": true
+    },
+    {
+      "base": {
+        "display": "ABSENT",
+        "state": "absent"
+      },
+      "card_key": "io.example/weather",
+      "category": "package_provenance",
+      "confidence": "high",
+      "explanation": "Declared package provenance field `packages[pypi-6945203a64].registry_type` was newly declared. This is declaration drift; observed runtime behavior remains UNKNOWN.",
+      "head": {
+        "display": "pypi",
+        "state": "present"
+      },
+      "kind": "added",
+      "locations": [
+        "current-base.server.json",
+        "current-head.server.json"
+      ],
+      "path": "packages[pypi-6945203a64].registry_type",
+      "rule_id": "MCP003",
+      "severity": "medium",
+      "source_contracts": [
+        "mcp_registry_server_json"
+      ],
+      "standard": true
+    },
+    {
+      "base": {
+        "display": "ABSENT",
+        "state": "absent"
+      },
+      "card_key": "io.example/weather",
+      "category": "transport",
+      "confidence": "high",
+      "explanation": "Declared transport field `packages[pypi-6945203a64].transport.type` was newly declared. This is declaration drift; observed runtime behavior remains UNKNOWN.",
+      "head": {
+        "display": "stdio",
+        "state": "present"
+      },
+      "kind": "added",
+      "locations": [
+        "current-base.server.json",
+        "current-head.server.json"
+      ],
+      "path": "packages[pypi-6945203a64].transport.type",
+      "rule_id": "MCP004",
+      "severity": "medium",
+      "source_contracts": [
+        "mcp_registry_server_json"
+      ],
+      "standard": true
+    },
+    {
+      "base": {
+        "display": "ABSENT",
+        "state": "absent"
+      },
+      "card_key": "io.example/weather",
+      "category": "package_provenance",
+      "confidence": "high",
+      "explanation": "Declared package provenance field `packages[pypi-6945203a64].version` was newly declared. This is declaration drift; observed runtime behavior remains UNKNOWN.",
+      "head": {
+        "display": "2.0.0",
+        "state": "present"
+      },
+      "kind": "added",
+      "locations": [
+        "current-base.server.json",
+        "current-head.server.json"
+      ],
+      "path": "packages[pypi-6945203a64].version",
+      "rule_id": "MCP003",
+      "severity": "medium",
+      "source_contracts": [
+        "mcp_registry_server_json"
+      ],
+      "standard": true
+    },
+    {
+      "base": {
+        "display": "<array sha256:12ceba8517dc>",
+        "state": "present"
+      },
+      "card_key": "io.example/weather",
+      "category": "endpoint",
+      "confidence": "high",
+      "explanation": "Declared endpoint field `remotes.declared` changed value. This is declaration drift; observed runtime behavior remains UNKNOWN.",
+      "head": {
+        "display": "<array sha256:35e76f1d492e>",
+        "state": "present"
+      },
+      "kind": "changed",
+      "locations": [
+        "current-base.server.json",
+        "current-head.server.json"
+      ],
+      "path": "remotes.declared",
+      "rule_id": "MCP008",
+      "severity": "high",
+      "source_contracts": [
+        "mcp_registry_server_json"
+      ],
+      "standard": true
+    },
+    {
+      "base": {
+        "display": "ABSENT",
+        "state": "absent"
+      },
+      "card_key": "io.example/weather",
+      "category": "transport",
+      "confidence": "high",
+      "explanation": "Declared transport field `remotes[sse-a85e573281].type` was newly declared. This is declaration drift; observed runtime behavior remains UNKNOWN.",
+      "head": {
+        "display": "sse",
+        "state": "present"
+      },
+      "kind": "added",
+      "locations": [
+        "current-base.server.json",
+        "current-head.server.json"
+      ],
+      "path": "remotes[sse-a85e573281].type",
+      "rule_id": "MCP004",
+      "severity": "medium",
+      "source_contracts": [
+        "mcp_registry_server_json"
+      ],
+      "standard": true
+    },
+    {
+      "base": {
+        "display": "ABSENT",
+        "state": "absent"
+      },
+      "card_key": "io.example/weather",
+      "category": "endpoint",
+      "confidence": "high",
+      "explanation": "Declared endpoint field `remotes[sse-a85e573281].url` was newly declared. This is declaration drift; observed runtime behavior remains UNKNOWN.",
+      "head": {
+        "display": "https://weather.example.test/sse",
+        "state": "present"
+      },
+      "kind": "added",
+      "locations": [
+        "current-base.server.json",
+        "current-head.server.json"
+      ],
+      "path": "remotes[sse-a85e573281].url",
+      "rule_id": "MCP008",
+      "severity": "high",
+      "source_contracts": [
+        "mcp_registry_server_json"
+      ],
+      "standard": true
+    },
+    {
+      "base": {
+        "display": "ABSENT",
+        "state": "absent"
+      },
+      "card_key": "io.example/weather",
+      "category": "transport",
+      "confidence": "high",
+      "explanation": "Declared transport field `remotes[streamable-http-2b21c26808].type` was newly declared. This is declaration drift; observed runtime behavior remains UNKNOWN.",
+      "head": {
+        "display": "streamable-http",
+        "state": "present"
+      },
+      "kind": "added",
+      "locations": [
+        "current-base.server.json",
+        "current-head.server.json"
+      ],
+      "path": "remotes[streamable-http-2b21c26808].type",
+      "rule_id": "MCP004",
+      "severity": "medium",
+      "source_contracts": [
+        "mcp_registry_server_json"
+      ],
+      "standard": true
+    },
+    {
+      "base": {
+        "display": "ABSENT",
+        "state": "absent"
+      },
+      "card_key": "io.example/weather",
+      "category": "endpoint",
+      "confidence": "high",
+      "explanation": "Declared endpoint field `remotes[streamable-http-2b21c26808].url` was newly declared. This is declaration drift; observed runtime behavior remains UNKNOWN.",
+      "head": {
+        "display": "https://weather.example.test/v2/mcp",
+        "state": "present"
+      },
+      "kind": "added",
+      "locations": [
+        "current-base.server.json",
+        "current-head.server.json"
+      ],
+      "path": "remotes[streamable-http-2b21c26808].url",
+      "rule_id": "MCP008",
+      "severity": "high",
+      "source_contracts": [
+        "mcp_registry_server_json"
+      ],
+      "standard": true
+    },
+    {
+      "base": {
+        "display": "[Authorization]",
+        "state": "present"
+      },
+      "card_key": "io.example/weather",
+      "category": "authentication",
+      "confidence": "high",
+      "explanation": "Declared authentication field `remotes[streamable-http-572618c3b3].headers.declared` is no longer declared. This is declaration drift; observed runtime behavior remains UNKNOWN.",
+      "head": {
+        "display": "ABSENT",
+        "state": "absent"
+      },
+      "kind": "removed",
+      "locations": [
+        "current-base.server.json",
+        "current-head.server.json"
+      ],
+      "path": "remotes[streamable-http-572618c3b3].headers.declared",
+      "rule_id": "MCP005",
+      "severity": "high",
+      "source_contracts": [
+        "mcp_registry_server_json"
+      ],
+      "standard": true
+    },
+    {
+      "base": {
+        "display": "true",
+        "state": "present"
+      },
+      "card_key": "io.example/weather",
+      "category": "authentication",
+      "confidence": "high",
+      "explanation": "Declared authentication field `remotes[streamable-http-572618c3b3].headers[Authorization].is_required` is no longer declared. This is declaration drift; observed runtime behavior remains UNKNOWN.",
+      "head": {
+        "display": "ABSENT",
+        "state": "absent"
+      },
+      "kind": "removed",
+      "locations": [
+        "current-base.server.json",
+        "current-head.server.json"
+      ],
+      "path": "remotes[streamable-http-572618c3b3].headers[Authorization].is_required",
+      "rule_id": "MCP005",
+      "severity": "high",
+      "source_contracts": [
+        "mcp_registry_server_json"
+      ],
+      "standard": true
+    },
+    {
+      "base": {
+        "display": "true",
+        "state": "present"
+      },
+      "card_key": "io.example/weather",
+      "category": "authentication",
+      "confidence": "high",
+      "explanation": "Declared authentication field `remotes[streamable-http-572618c3b3].headers[Authorization].is_secret` is no longer declared. This is declaration drift; observed runtime behavior remains UNKNOWN.",
+      "head": {
+        "display": "ABSENT",
+        "state": "absent"
+      },
+      "kind": "removed",
+      "locations": [
+        "current-base.server.json",
+        "current-head.server.json"
+      ],
+      "path": "remotes[streamable-http-572618c3b3].headers[Authorization].is_secret",
+      "rule_id": "MCP005",
+      "severity": "high",
+      "source_contracts": [
+        "mcp_registry_server_json"
+      ],
+      "standard": true
+    },
+    {
+      "base": {
+        "display": "Authorization",
+        "state": "present"
+      },
+      "card_key": "io.example/weather",
+      "category": "authentication",
+      "confidence": "high",
+      "explanation": "Declared authentication field `remotes[streamable-http-572618c3b3].headers[Authorization].name` is no longer declared. This is declaration drift; observed runtime behavior remains UNKNOWN.",
+      "head": {
+        "display": "ABSENT",
+        "state": "absent"
+      },
+      "kind": "removed",
+      "locations": [
+        "current-base.server.json",
+        "current-head.server.json"
+      ],
+      "path": "remotes[streamable-http-572618c3b3].headers[Authorization].name",
+      "rule_id": "MCP005",
+      "severity": "high",
+      "source_contracts": [
+        "mcp_registry_server_json"
+      ],
+      "standard": true
+    },
+    {
+      "base": {
+        "display": "streamable-http",
+        "state": "present"
+      },
+      "card_key": "io.example/weather",
+      "category": "transport",
+      "confidence": "high",
+      "explanation": "Declared transport field `remotes[streamable-http-572618c3b3].type` is no longer declared. This is declaration drift; observed runtime behavior remains UNKNOWN.",
+      "head": {
+        "display": "ABSENT",
+        "state": "absent"
+      },
+      "kind": "removed",
+      "locations": [
+        "current-base.server.json",
+        "current-head.server.json"
+      ],
+      "path": "remotes[streamable-http-572618c3b3].type",
+      "rule_id": "MCP004",
+      "severity": "high",
+      "source_contracts": [
+        "mcp_registry_server_json"
+      ],
+      "standard": true
+    },
+    {
+      "base": {
+        "display": "https://weather.example.test/mcp",
+        "state": "present"
+      },
+      "card_key": "io.example/weather",
+      "category": "endpoint",
+      "confidence": "high",
+      "explanation": "Declared endpoint field `remotes[streamable-http-572618c3b3].url` is no longer declared. This is declaration drift; observed runtime behavior remains UNKNOWN.",
+      "head": {
+        "display": "ABSENT",
+        "state": "absent"
+      },
+      "kind": "removed",
+      "locations": [
+        "current-base.server.json",
+        "current-head.server.json"
+      ],
+      "path": "remotes[streamable-http-572618c3b3].url",
+      "rule_id": "MCP008",
+      "severity": "medium",
+      "source_contracts": [
+        "mcp_registry_server_json"
+      ],
+      "standard": true
+    },
+    {
+      "base": {
+        "display": "repo-100",
+        "state": "present"
+      },
+      "card_key": "io.example/weather",
+      "category": "package_provenance",
+      "confidence": "high",
+      "explanation": "Declared package provenance field `repository.id` changed value. This is declaration drift; observed runtime behavior remains UNKNOWN.",
+      "head": {
+        "display": "repo-200",
+        "state": "present"
+      },
+      "kind": "changed",
+      "locations": [
+        "current-base.server.json",
+        "current-head.server.json"
+      ],
+      "path": "repository.id",
+      "rule_id": "MCP003",
+      "severity": "high",
+      "source_contracts": [
+        "mcp_registry_server_json"
+      ],
+      "standard": true
+    },
+    {
+      "base": {
+        "display": "[stdio, streamable-http]",
+        "state": "present"
+      },
+      "card_key": "io.example/weather",
+      "category": "transport",
+      "confidence": "high",
+      "explanation": "Declared transport field `transports.declared` declares a strict superset. This is declaration drift; observed runtime behavior remains UNKNOWN.",
+      "head": {
+        "display": "[sse, stdio, streamable-http]",
+        "state": "present"
+      },
+      "kind": "widened",
+      "locations": [
+        "current-base.server.json",
+        "current-head.server.json"
+      ],
+      "path": "transports.declared",
+      "rule_id": "MCP004",
+      "severity": "medium",
+      "source_contracts": [
+        "mcp_registry_server_json"
+      ],
+      "standard": true
+    }
+  ],
+  "contract_version": "1.0.0",
+  "gate": {
+    "exit_code": 0,
+    "fail_on": "high",
+    "mode": "observe",
+    "reason": "Max severity critical is recorded but observe mode never fails.",
+    "status": "observe",
+    "threshold_met": true
+  },
+  "inputs": {
+    "base": {
+      "card_count": 1,
+      "cards": [
+        {
+          "kind": "file",
+          "label": "snapshots/current-base.server.json",
+          "path": "current-base.server.json",
+          "sha256": "f95c8b675fa9bc3b35ecce6ed982d9567cb887cb841b42e56bc4e3a9cdd7956b"
+        }
+      ],
+      "kind": "file",
+      "label": "snapshots/current-base.server.json"
+    },
+    "head": {
+      "card_count": 1,
+      "cards": [
+        {
+          "kind": "file",
+          "label": "snapshots/current-head.server.json",
+          "path": "current-head.server.json",
+          "sha256": "bb32a943a934219ac16bd812d59b1ab4cd5feb556ca6ff5e85357f3c4aa3be87"
+        }
+      ],
+      "kind": "file",
+      "label": "snapshots/current-head.server.json"
+    }
+  },
+  "normalized_cards": {
+    "base": [
+      {
+        "contract_family": "mcp_registry_server_json",
+        "issues": [],
+        "key": "io.example/weather",
+        "provenance": {
+          "kind": "file",
+          "label": "snapshots/current-base.server.json",
+          "path": "current-base.server.json",
+          "sha256": "f95c8b675fa9bc3b35ecce6ed982d9567cb887cb841b42e56bc4e3a9cdd7956b"
+        },
+        "schema_status": "recognized",
+        "schema_uri": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "validity": "valid"
+      }
+    ],
+    "head": [
+      {
+        "contract_family": "mcp_registry_server_json",
+        "issues": [],
+        "key": "io.example/weather",
+        "provenance": {
+          "kind": "file",
+          "label": "snapshots/current-head.server.json",
+          "path": "current-head.server.json",
+          "sha256": "bb32a943a934219ac16bd812d59b1ab4cd5feb556ca6ff5e85357f3c4aa3be87"
+        },
+        "schema_status": "recognized",
+        "schema_uri": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "validity": "valid"
+      }
+    ]
+  },
+  "report_id": "mcp-drift-57ac1b1141c612c35bbc",
+  "safety_boundary": "Declared metadata comparison only. No network, credential, registry, server, or runtime observation was performed; observed runtime behavior remains UNKNOWN.",
+  "schema_version": "1.0.0",
+  "standards": {
+    "as_of": "2026-08-11",
+    "interpretation": {
+      "design_inferences": "Severity and widened/narrowed classifications are deterministic product policy, not MCP normative requirements.",
+      "standard_requirements": "Registry server.json fields and Registry API wrapper metadata are interpreted only under their pinned contracts; protocol discovery fields are separately identified under the pinned MCP protocol.",
+      "vendor_extensions": "Vendor aliases and unknown fields retain their original paths and are never promoted to standard claims."
+    },
+    "protocol": {
+      "commit": "b25c0874bf0ba699a58e21ef06f659d839659de3",
+      "contract": "Model Context Protocol",
+      "repository": "https://github.com/modelcontextprotocol/modelcontextprotocol",
+      "version": "2026-07-28"
+    },
+    "registry": {
+      "commit": "a25f166b4b5bee06eeecb75e4f37b2a44a8aa5be",
+      "contract": "MCP Registry server.json and Generic Registry API v0.1",
+      "draft_schema_path": "docs/reference/server-json/draft/server.schema.json",
+      "repository": "https://github.com/modelcontextprotocol/registry",
+      "server_schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json"
+    }
+  },
+  "summary": {
+    "categories": {
+      "authentication": 9,
+      "capability": 2,
+      "endpoint": 6,
+      "extension": 1,
+      "identity": 1,
+      "package_provenance": 10,
+      "transport": 7,
+      "version": 1
+    },
+    "changes": 37,
+    "kinds": {
+      "added": 13,
+      "changed": 13,
+      "removed": 10,
+      "widened": 1
+    },
+    "max_severity": "critical",
+    "unknown_changes": 0
+  }
+}
